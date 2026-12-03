@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-stamp"
+version = "1.0.0"
+description = "Windows evidence capture, RFC3161 stamping, and offline verification"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [{ name = "evidence-stamp contributors" }]
+dependencies = []
+
+[project.scripts]
+evidence-stamp-mcp = "evidence_stamp.mcp_server:main"
+evidence-stamp-verify = "evidence_stamp.verify_cli:main"
+evidence-stamp-stamp = "evidence_stamp.stamp_cli:main"
+
+[tool.setuptools]
+packages = ["evidence_stamp"]
+include-package-data = true
+
+[tool.setuptools.data-files]
+"certs" = ["certs/tsa-ca.pem"]
+"scripts" = ["scripts/capture-window.ps1", "scripts/stamp.ps1"]

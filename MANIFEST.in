@@ -1,0 +1,6 @@
+# This file lists source distributions' non-package resources.
+include README.md
+include LICENSE
+include certs/tsa-ca.pem
+recursive-include evidence_stamp *.py
+recursive-include scripts *.ps1 *.py

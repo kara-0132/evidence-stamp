@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Secret/ephemeral TSA material must never enter source control.
+scripts/_tsa/
+*.pem
+!certs/tsa-ca.pem
+*.key
+*.tsr
+*.tsq
+*.forensic.json
+!examples/synthetic-case/*.forensic.json
+*.log
+
+# Local test outputs

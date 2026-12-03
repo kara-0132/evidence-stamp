@@ -1,0 +1,11 @@
+{
+  "file": "sample.txt",
+  "sha256": "6a5073b31f407e75bf1554e2d08a4800f50737956b3222dca6fcd74fae30e6c9",
+  "size": 40,
+  "captured_at": "2026-12-02T14:36:28.4880006Z",
+  "window_title": "Evidence Sample",
+  "host": "sample-host",
+  "note": "M1 synthetic test case",
+  "tsr_path": null,
+  "prev_record_hash": null
+}
